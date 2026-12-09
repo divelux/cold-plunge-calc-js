@@ -1,0 +1,16 @@
+{
+  "name": "cold-plunge-calc",
+  "version": "1.0.0",
+  "description": "Cold plunge math: ice needed to cool a tub, tub volume and fill line, chiller electricity cost by U.S. state (EIA). No dependencies.",
+  "main": "index.js",
+  "files": ["index.js", "index.d.ts", "rates.json", "README.md", "LICENSE"],
+  "types": "index.d.ts",
+  "scripts": { "test": "node test/test.js" },
+  "keywords": ["cold-plunge", "ice-bath", "chiller", "calculator", "electricity-cost", "heat-of-fusion", "eia", "wellness"],
+  "homepage": "https://diveluxwellness.com/tools/cold-plunge-volume-calculator/",
+  "repository": { "type": "git", "url": "git+https://github.com/divelux/cold-plunge-calc-js.git" },
+  "bugs": { "url": "https://github.com/divelux/cold-plunge-calc-js/issues" },
+  "author": "DIVELUX Inc. (https://diveluxwellness.com/)",
+  "license": "MIT",
+  "engines": { "node": ">=14" }
+}
